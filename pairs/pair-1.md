@@ -1,1 +1,3 @@
 The coffee machine on the third floor had started giving advice.
+
+Because it noticed how people kept taking “café au lait” instead of taking coffee + a milk order.
